@@ -218,7 +218,7 @@ namespace MSMQ.Messaging
         /// </devdoc>
         public MessageQueue(string path, bool sharedModeDenyReceive, bool enableCache)
         {
-            this.path = path;
+            this.Path = path;
             this.enableCache = enableCache;
             if (sharedModeDenyReceive)
             {
@@ -239,7 +239,7 @@ namespace MSMQ.Messaging
         public MessageQueue(string path, bool sharedModeDenyReceive,
                             bool enableCache, QueueAccessMode accessMode)
         {
-            this.path = path;
+            this.Path = path;
             this.enableCache = enableCache;
             if (sharedModeDenyReceive)
             {
@@ -258,7 +258,7 @@ namespace MSMQ.Messaging
         {
             PropertyFilter.Id = true;
             this.id = id;
-            this.path = path;
+            this.Path = path;
             this.accessMode = QueueAccessMode.SendAndReceive;
 
         }
